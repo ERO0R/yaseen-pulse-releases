@@ -1,6 +1,18 @@
+<p align="center">
+  <a href="https://pulse.yaseenlabs.com/ar/demo/"><img width="100%" src="images/Pulse-Handoff-ar.gif" alt="شرح نقل مهمة من Claude Code إلى Codex خلال 18 ثانية ببيانات تجريبية"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ERO0R/yaseen-pulse-releases/releases/tag/v1.2.0"><img alt="Preview 1.2.0" src="https://img.shields.io/badge/preview-1.2.0-de9471?style=flat-square"></a>
+  <a href="https://github.com/ERO0R/yaseen-pulse-releases/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/ERO0R/yaseen-pulse-releases?style=flat-square&amp;color=b9f65a&amp;label=stars"></a>
+  <a href="https://github.com/ERO0R/yaseen-pulse-releases/releases"><img alt="GitHub release asset downloads across all versions" src="https://img.shields.io/github/downloads/ERO0R/yaseen-pulse-releases/total?style=flat-square&amp;color=b9f65a&amp;label=GitHub%20downloads"></a>
+</p>
+
 <div dir="rtl">
 
 # دليل Pulse بالعربي
+
+[شاهد فيديو التسليم في 18 ثانية](https://raw.githubusercontent.com/ERO0R/yaseen-pulse-releases/main/images/Pulse-Handoff-ar.mp4)
 
 تابع عمل Claude Code وCodex من نافذة صغيرة على سطح مكتب ويندوز. يقارن Pulse الوقت المتبقّي للمهمة بالوقت المتوقّع لنفاد حصّتك. إذا اقترب الحد، تقدر تجهّز ملخّصاً وتكمل من نفس النقطة مع الوكيل الثاني.
 

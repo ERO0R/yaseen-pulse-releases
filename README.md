@@ -1,9 +1,15 @@
 <p align="center">
-  <a href="https://pulse.yaseenlabs.com/"><img src="images/pulse.png" width="100%" alt="Pulse. What ends first, the work or the limit? Illustrated with demonstration data."></a>
+  <a href="https://pulse.yaseenlabs.com/demo/"><img src="images/Pulse-Handoff-en.gif" width="100%" alt="An 18-second demo. Find Claude Code running tests, review the project handoff, then continue in Codex."></a>
 </p>
 
 <p align="center">
-  <strong>Windows x64 &nbsp; · &nbsp; 1.2.0 Preview &nbsp; · &nbsp; English & العربية</strong><br>
+  <a href="https://github.com/ERO0R/yaseen-pulse-releases/releases/tag/v1.2.0"><img alt="Preview 1.2.0" src="https://img.shields.io/badge/preview-1.2.0-de9471?style=flat-square"></a>
+  <a href="https://github.com/ERO0R/yaseen-pulse-releases/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/ERO0R/yaseen-pulse-releases?style=flat-square&amp;color=b9f65a&amp;label=stars"></a>
+  <a href="https://github.com/ERO0R/yaseen-pulse-releases/releases"><img alt="GitHub release asset downloads across all versions" src="https://img.shields.io/github/downloads/ERO0R/yaseen-pulse-releases/total?style=flat-square&amp;color=b9f65a&amp;label=GitHub%20downloads"></a>
+</p>
+
+<p align="center">
+  <strong>Windows x64 &nbsp; · &nbsp; English & العربية</strong> &nbsp; · &nbsp; <a href="https://raw.githubusercontent.com/ERO0R/yaseen-pulse-releases/main/images/Pulse-Handoff-en.mp4">18-second video</a><br>
   <a href="README.ar.md" dir="rtl"><b>الدليل العربي</b></a> &nbsp; · &nbsp; <a href="https://pulse.yaseenlabs.com/demo/">Interactive demo</a> &nbsp; · &nbsp; <a href="https://pulse.yaseenlabs.com/docs/">Docs</a> &nbsp; · &nbsp; <a href="CHANGELOG.md">Release history</a>
 </p>
 
