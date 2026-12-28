@@ -17,6 +17,10 @@
 
 Watch **Claude Code** and **Codex** work side by side on Windows. Pulse compares the time left on a task with the time left before a usage limit. If the limit looks closer, you can prepare a handoff while the first agent is still working.
 
+**[Get Yaseen Pulse from Microsoft Store](https://apps.microsoft.com/detail/9NGZK0TQ2CF5)** — now available for Windows x64. Microsoft Store manages installation and updates.
+
+The direct installer and portable downloads remain available below. Their unsigned-file warning applies to those downloads.
+
 **[Download the installer](https://github.com/ERO0R/yaseen-pulse-releases/releases/download/v1.2.0/YaseenPulse-Setup.exe)** &nbsp; · &nbsp; [Portable app](https://github.com/ERO0R/yaseen-pulse-releases/releases/download/v1.2.0/YaseenPulse.exe) &nbsp; · &nbsp; [Release notes and checksums](https://github.com/ERO0R/yaseen-pulse-releases/releases/tag/v1.2.0)
 
 > This preview was tested on Windows 11 x64. Windows 10 22H2 x64 remains unverified. The files are unsigned, so Windows SmartScreen may display a warning. [Verify your download](SUPPORT.md#verify-your-download) before running it.

@@ -2,6 +2,22 @@
 
 [Quick start](README.md) · [الدليل العربي](README.ar.md) · [Full troubleshooting guide](https://pulse.yaseenlabs.com/docs/troubleshooting/)
 
+## Microsoft Store edition
+
+[Install from Microsoft Store](https://apps.microsoft.com/detail/9NGZK0TQ2CF5). The Store manages updates. The checksum instructions below apply to the direct installer and portable downloads.
+
+Use one edition at a time. Before switching, disconnect Claude Code in the old edition and exit Pulse from its tray icon. Each edition keeps separate settings and history; these do not migrate automatically.
+
+Before uninstalling the Store edition, choose **Disconnect** in Pulse Settings to restore Claude Code's settings. If you already uninstalled it, reinstall Pulse and choose Disconnect. If Claude cannot start Pulse, enable Yaseen Pulse in Windows **App execution aliases**.
+
+### نسخة Microsoft Store
+
+[التثبيت من المتجر](https://apps.microsoft.com/detail/9NGZK0TQ2CF5). يتولى المتجر التحديثات. تعليمات البصمات أدناه تخص التحميل المباشر فقط.
+
+استخدم نسخة واحدة في كل مرة. قبل التبديل افصل ربط Claude Code من النسخة القديمة واخرج من أيقونة Pulse بجانب الساعة. لكل نسخة إعداداتها وسجلها، ولا ينتقلان تلقائيًا.
+
+قبل إزالة نسخة المتجر اختر **فصل** من إعدادات Pulse لاستعادة إعدادات Claude Code. إذا أزلتها بالفعل، أعد تثبيتها ثم اختر فصل. وإذا تعذّر تشغيل Pulse من Claude، فعّله ضمن **الأسماء المستعارة لتنفيذ التطبيقات** في إعدادات Windows.
+
 ## Verify your download
 
 Get the [Windows installer or portable app](https://github.com/ERO0R/yaseen-pulse-releases/releases/tag/v1.2.0). In PowerShell, switch to your download folder and run the line for the file you chose.

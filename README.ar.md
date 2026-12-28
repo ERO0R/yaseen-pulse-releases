@@ -18,6 +18,10 @@
 
 **الإصدار 1.2.0 للمعاينة** · [التجربة التفاعلية](https://pulse.yaseenlabs.com/ar/demo/) · [ملاحظات الإصدار](https://pulse.yaseenlabs.com/ar/releases/) · [English](README.md)
 
+[**تحميل Yaseen Pulse من Microsoft Store**](https://apps.microsoft.com/detail/9NGZK0TQ2CF5) — متاح الآن لويندوز x64، ويتولى المتجر التثبيت والتحديثات.
+
+تبقى روابط المثبّت والنسخة المحمولة متاحة أدناه. تنبيه الملفات غير الموقّعة يخص هذه التحميلات المباشرة.
+
 [**تحميل المثبّت**](https://github.com/ERO0R/yaseen-pulse-releases/releases/download/v1.2.0/YaseenPulse-Setup.exe) · [تحميل النسخة المحمولة](https://github.com/ERO0R/yaseen-pulse-releases/releases/download/v1.2.0/YaseenPulse.exe) · [بصمات الملفات](https://github.com/ERO0R/yaseen-pulse-releases/releases/download/v1.2.0/SHA256SUMS.txt)
 
 ![لوحة المتابعة بالعربية تعرض جلسات تجريبية وموعد تجدد الحصة لكل وكيل](images/ar-dashboard.png)
